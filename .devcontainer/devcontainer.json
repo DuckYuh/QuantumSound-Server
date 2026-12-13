@@ -1,0 +1,5 @@
+{
+  "name": "Node.js & pnpm",
+  "image": "https://microsoft.com",
+  "postCreateCommand": "npm install -g pnpm && pnpm install"
+}
